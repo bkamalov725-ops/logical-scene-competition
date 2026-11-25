@@ -1,0 +1,10 @@
+{
+  "validation": "local source and packaging checks; no new full training",
+  "unit_tests_run": 40,
+  "unit_tests_passed": 35,
+  "unit_tests_skipped": 5,
+  "skip_reason": "Competition data and optional ImageNet binaries are intentionally absent from Git",
+  "competition_data_and_prediction_csv_included": false,
+  "notebooks_have_saved_outputs": false,
+  "original_0_99809_notebook_preserved": true
+}

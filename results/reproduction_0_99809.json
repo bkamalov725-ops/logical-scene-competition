@@ -1,0 +1,21 @@
+{
+  "public_roc_auc": 0.99809,
+  "public_score_source": "reported by the participant",
+  "private_roc_auc": null,
+  "validation_roc_auc_rounded_in_log": 0.998207,
+  "validation_accuracy_rounded_in_log": 0.9783,
+  "original_notebook_sha256": "864aa5a07b5e0868451e73d63a2c3e451c030c09e8af417deaa393c7258cfa3b",
+  "original_prediction_csv_sha256": "ddcad9a3a1b81cd01fb1e4c8f001c10fcad789009ef99173f2b6fe38e696b020",
+  "original_prediction_csv_in_repository": false,
+  "run": {
+    "runtime_seconds": 5080.21,
+    "train_scenes": 6000,
+    "test_scenes": 6000,
+    "rows": 35992,
+    "backend": "GPU 0, GPU 1",
+    "branches_restored": 0,
+    "branches_total": 2
+  },
+  "within_competition_50_minute_limit": false,
+  "exact_score_of_a_fresh_gpu_retraining_not_guaranteed": true
+}

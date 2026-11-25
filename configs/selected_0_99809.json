@@ -1,0 +1,94 @@
+{
+  "branches": [
+    {
+      "vision": {
+        "seed": 42,
+        "max_regions": 22,
+        "variant": "occlusion",
+        "augmentation": "mixed",
+        "partial_objects": true,
+        "encoder": "cnn",
+        "refine_hidden": [
+          48,
+          32
+        ],
+        "cnn_epochs": 28,
+        "cnn_mix": 0.5,
+        "cnn_width": 24,
+        "cnn_geometry": false,
+        "cnn_contact": true,
+        "cnn_backbone": "resnet18",
+        "cnn_lr": 0.0008,
+        "cnn_batch_size": 96,
+        "refine_strength": 0.55
+      },
+      "classifiers": [
+        {
+          "iterations": 450,
+          "depth": 8,
+          "learning_rate": 0.055,
+          "l2_leaf_reg": 10.0,
+          "random_seed": 243
+        }
+      ],
+      "count_weights": {
+        "counting": 0.15,
+        "spatial_counting": 0.15,
+        "comparison": 0.15
+      },
+      "weight": 0.5
+    },
+    {
+      "vision": {
+        "seed": 42,
+        "variant": "recall",
+        "max_regions": 24,
+        "augmentation": "none",
+        "partial_objects": true,
+        "encoder": "instance",
+        "refine_hidden": [
+          48,
+          32
+        ],
+        "cnn_epochs": 28,
+        "cnn_mix": 0.5,
+        "cnn_width": 24,
+        "cnn_geometry": true,
+        "cnn_contact": false,
+        "instance_epochs": 20,
+        "instance_samples": 6144,
+        "instance_width": 16,
+        "instance_side": 80,
+        "instance_batch_size": 128,
+        "instance_threshold": 0.65,
+        "cnn_backbone": "resnet18",
+        "cnn_lr": 0.0008,
+        "cnn_batch_size": 96,
+        "refine_strength": 0.55
+      },
+      "classifiers": [
+        {
+          "iterations": 710,
+          "depth": 6,
+          "learning_rate": 0.04,
+          "l2_leaf_reg": 6.0,
+          "random_seed": 137
+        },
+        {
+          "iterations": 450,
+          "depth": 8,
+          "learning_rate": 0.055,
+          "l2_leaf_reg": 10.0,
+          "random_seed": 243
+        }
+      ],
+      "count_weights": {
+        "counting": 0.15,
+        "spatial_counting": 0.15,
+        "comparison": 0.15
+      },
+      "weight": 0.5
+    }
+  ],
+  "final_backend": "gpu"
+}

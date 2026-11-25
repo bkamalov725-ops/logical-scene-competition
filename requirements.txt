@@ -1,0 +1,12 @@
+numpy
+scipy
+scikit-learn
+catboost
+Pillow
+torch
+torchvision
+nbformat
+ipython
+nbconvert
+matplotlib
+pandas
